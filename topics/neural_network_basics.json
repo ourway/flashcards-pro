@@ -1,0 +1,202 @@
+[
+  {
+    "question": "What is a neural network in simple terms?",
+    "answer": "A neural network is a computational system inspired by the human brain that learns patterns from data. It consists of interconnected nodes (neurons) organized in layers that process information to make predictions or decisions."
+  },
+  {
+    "question": "What is the basic building block of a neural network?",
+    "answer": "The neuron (or node) is the basic building block. Each neuron receives inputs, performs calculations, and produces an output that can be passed to other neurons."
+  },
+  {
+    "question": "What are weights in a neural network?",
+    "answer": "Weights are numerical values that determine the strength of connection between neurons. They are multiplied by input values and are adjusted during training to help the network learn patterns."
+  },
+  {
+    "question": "What are biases in a neural network?",
+    "answer": "Biases are constant values added to the weighted sum of inputs in a neuron. They allow the activation function to shift left or right, providing flexibility to fit the data better."
+  },
+  {
+    "question": "What is the purpose of an activation function?",
+    "answer": "Activation functions introduce non-linearity into the network, allowing it to learn complex patterns. Without them, the network would only be able to learn linear relationships, no matter how many layers it has."
+  },
+  {
+    "question": "What is the Sigmoid activation function?",
+    "answer": "Sigmoid is an activation function that squashes any input value into a range between 0 and 1. The formula is f(x) = 1 / (1 + e^(-x)). It's smooth and differentiable but can cause vanishing gradient problems."
+  },
+  {
+    "question": "What is ReLU (Rectified Linear Unit)?",
+    "answer": "ReLU is an activation function defined as f(x) = max(0, x). It outputs the input directly if positive, otherwise outputs zero. It's computationally efficient and helps mitigate vanishing gradient problems."
+  },
+  {
+    "question": "What are the advantages of ReLU over Sigmoid?",
+    "answer": "ReLU is computationally simpler, avoids vanishing gradients for positive inputs, and leads to faster convergence. It also promotes sparsity in activations, which can be beneficial for learning."
+  },
+  {
+    "question": "What is the vanishing gradient problem?",
+    "answer": "The vanishing gradient problem occurs when gradients become extremely small during backpropagation, causing weights in early layers to update very slowly or stop learning altogether. This is common with sigmoid and tanh functions."
+  },
+  {
+    "question": "What is gradient descent?",
+    "answer": "Gradient descent is an optimization algorithm used to minimize the loss function by iteratively adjusting weights and biases in the direction that reduces error the most. It's like walking downhill to find the lowest point in a valley."
+  },
+  {
+    "question": "What is the learning rate in gradient descent?",
+    "answer": "The learning rate is a hyperparameter that controls how much we adjust the weights with each update. Too high causes overshooting, too low makes training slow. It's like the step size when walking downhill."
+  },
+  {
+    "question": "What is backpropagation?",
+    "answer": "Backpropagation is the algorithm for calculating gradients efficiently by applying the chain rule from calculus. It propagates error backwards from the output layer to the input layer to determine how much each weight contributed to the error."
+  },
+  {
+    "question": "What is a loss function?",
+    "answer": "A loss function measures how wrong the network's predictions are compared to the actual values. It quantifies the error, and the goal of training is to minimize this error."
+  },
+  {
+    "question": "What is the difference between regression and classification?",
+    "answer": "Regression predicts continuous values (like house prices), while classification predicts discrete categories (like spam/not spam). Different loss functions are used for each type of problem."
+  },
+  {
+    "question": "What is Mean Squared Error (MSE) loss?",
+    "answer": "MSE is a common loss function for regression problems. It calculates the average of squared differences between predicted and actual values. MSE = (1/n) * Σ(predicted - actual)²"
+  },
+  {
+    "question": "What is Cross-Entropy loss?",
+    "answer": "Cross-entropy loss is used for classification problems. It measures the difference between two probability distributions - the predicted probabilities and the true labels. It works well with softmax output."
+  },
+  {
+    "question": "What is the Softmax function?",
+    "answer": "Softmax converts a vector of raw scores into probabilities that sum to 1. It's commonly used in the output layer for multi-class classification. Each output represents the probability of that class."
+  },
+  {
+    "question": "What are epochs in neural network training?",
+    "answer": "An epoch is one complete pass of the entire training dataset through the neural network during training. Multiple epochs are usually needed for the network to learn patterns effectively."
+  },
+  {
+    "question": "What is batch size?",
+    "answer": "Batch size is the number of training examples used in one forward/backward pass. The entire dataset is divided into batches. Larger batches require more memory but provide more stable gradient estimates."
+  },
+  {
+    "question": "What is the difference between batch, stochastic, and mini-batch gradient descent?",
+    "answer": "Batch uses the entire dataset for each update (stable but slow), stochastic uses one sample at a time (fast but noisy), mini-batch uses small groups of samples (balanced approach, most common)."
+  },
+  {
+    "question": "What is overfitting?",
+    "answer": "Overfitting occurs when a model learns the training data too well, including noise and random fluctuations, but fails to generalize to new, unseen data. The model becomes too complex for the underlying pattern."
+  },
+  {
+    "question": "What is underfitting?",
+    "answer": "Underfitting occurs when a model is too simple to capture the underlying pattern in the data. It performs poorly on both training and test data because it hasn't learned the true relationships."
+  },
+  {
+    "question": "What is regularization?",
+    "answer": "Regularization is a technique to prevent overfitting by adding a penalty term to the loss function that discourages complex models. Common methods include L1 (Lasso) and L2 (Ridge) regularization."
+  },
+  {
+    "question": "What is dropout regularization?",
+    "answer": "Dropout is a regularization technique where randomly selected neurons are ignored during training. This prevents neurons from co-adapting too much and makes the network more robust."
+  },
+  {
+    "question": "What are hyperparameters?",
+    "answer": "Hyperparameters are configuration settings that are set before training begins and are not learned from data. Examples include learning rate, number of layers, number of neurons per layer, and batch size."
+  },
+  {
+    "question": "What is the input layer?",
+    "answer": "The input layer is the first layer that receives the raw input data. Each neuron in this layer typically represents one feature of the input data."
+  },
+  {
+    "question": "What are hidden layers?",
+    "answer": "Hidden layers are layers between the input and output layers where most computations occur. They extract and transform features from the input data through multiple levels of abstraction."
+  },
+  {
+    "question": "What is the output layer?",
+    "answer": "The output layer produces the final prediction or classification. The number of neurons and activation function depend on the problem type (regression, binary classification, multi-class classification)."
+  },
+  {
+    "question": "What is a deep neural network?",
+    "answer": "A deep neural network has multiple hidden layers between the input and output layers. The 'deep' refers to many layers, enabling the network to learn hierarchical features."
+  },
+  {
+    "question": "What is forward propagation?",
+    "answer": "Forward propagation is the process where input data passes through the network layer by layer to produce an output. Each layer applies weights, sums inputs, and applies activation functions."
+  },
+  {
+    "question": "How does forward propagation work mathematically?",
+    "answer": "For each neuron: Calculate weighted sum Z = (inputs × weights) + bias, then apply activation function A = f(Z). This process repeats layer by layer until the output is generated."
+  },
+  {
+    "question": "What is the chain rule in backpropagation?",
+    "answer": "The chain rule from calculus is used in backpropagation to calculate gradients layer by layer. It breaks down the gradient calculation into manageable steps by multiplying derivatives along the computation path."
+  },
+  {
+    "question": "What are optimizers?",
+    "answer": "Optimizers are algorithms that update weights and biases to minimize the loss function. Gradient descent is the basic optimizer, but advanced ones like Adam, RMSprop adapt the learning rate during training."
+  },
+  {
+    "question": "What is the Adam optimizer?",
+    "answer": "Adam (Adaptive Moment Estimation) is a popular optimizer that combines ideas from RMSprop and momentum. It adapts learning rates for each parameter and uses moving averages of gradients for more stable updates."
+  },
+  {
+    "question": "What is momentum in optimization?",
+    "answer": "Momentum helps gradient descent navigate ravines and small noise more efficiently by accumulating a velocity vector in the direction of consistent gradient, helping to speed up convergence and reduce oscillations."
+  },
+  {
+    "question": "What is batch normalization?",
+    "answer": "Batch normalization is a technique that normalizes the inputs to each layer to have zero mean and unit variance. This stabilizes training, allows higher learning rates, and reduces sensitivity to initialization."
+  },
+  {
+    "question": "What are convolutional neural networks (CNNs)?",
+    "answer": "CNNs are specialized neural networks for processing grid-like data such as images. They use convolutional layers that apply filters to detect spatial patterns and hierarchies of features."
+  },
+  {
+    "question": "What are recurrent neural networks (RNNs)?",
+    "answer": "RNNs are designed for sequential data where the order matters. They have loops that allow information to persist, making them suitable for tasks like time series prediction and natural language processing."
+  },
+  {
+    "question": "What is the tanh activation function?",
+    "answer": "Tanh (hyperbolic tangent) is an activation function that squashes inputs to the range [-1, 1]. It's zero-centered, which can make learning easier, but still suffers from vanishing gradients like sigmoid."
+  },
+  {
+    "question": "What is Leaky ReLU?",
+    "answer": "Leaky ReLU is a variant of ReLU that allows a small, non-zero gradient when the input is negative (f(x) = max(0.01x, x)). This prevents 'dying ReLU' where neurons stop learning entirely."
+  },
+  {
+    "question": "What is the dying ReLU problem?",
+    "answer": "Dying ReLU occurs when neurons always output zero because their weights cause them to always receive negative inputs. Once this happens, gradients become zero and the neuron stops learning permanently."
+  },
+  {
+    "question": "What is early stopping?",
+    "answer": "Early stopping is a regularization technique where training is stopped when performance on a validation set starts to degrade, preventing overfitting while achieving good generalization."
+  },
+  {
+    "question": "What is a validation set?",
+    "answer": "A validation set is a portion of the data used during training to evaluate model performance and tune hyperparameters. It's not used for training but helps prevent overfitting to the training set."
+  },
+  {
+    "question": "What is the bias-variance tradeoff?",
+    "answer": "The bias-variance tradeoff describes the tension between model complexity (variance) and model simplicity (bias). High bias causes underfitting, high variance causes overfitting. The goal is to find the right balance."
+  },
+  {
+    "question": "What is weight initialization?",
+    "answer": "Weight initialization is the process of setting initial values for weights before training. Proper initialization (like Xavier/Glorot or He initialization) is crucial for effective training and avoiding vanishing/exploding gradients."
+  },
+  {
+    "question": "What are exploding gradients?",
+    "answer": "Exploding gradients occur when gradients become extremely large during backpropagation, causing weight updates to be too large and making training unstable. This is the opposite problem of vanishing gradients."
+  },
+  {
+    "question": "What is gradient clipping?",
+    "answer": "Gradient clipping is a technique to prevent exploding gradients by limiting the magnitude of gradients during backpropagation. If gradients exceed a threshold, they are scaled down proportionally."
+  },
+  {
+    "question": "What is transfer learning?",
+    "answer": "Transfer learning is using a pre-trained model on a new, related task. Instead of training from scratch, you start with weights learned from a large dataset and fine-tune them for your specific problem."
+  },
+  {
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "answer": "Supervised learning uses labeled data (inputs with correct outputs), while unsupervised learning finds patterns in unlabeled data. Neural networks are commonly used for supervised learning tasks."
+  },
+  {
+    "question": "What is a computational graph?",
+    "answer": "A computational graph represents the flow of computations in a neural network as a directed graph where nodes are operations and edges are data (tensors). This abstraction makes automatic differentiation for backpropagation possible."
+  }
+]
